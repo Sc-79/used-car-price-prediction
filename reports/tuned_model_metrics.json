@@ -1,0 +1,13 @@
+{
+    "best_parameters": {
+        "regressor__n_estimators": 200,
+        "regressor__min_samples_split": 5,
+        "regressor__min_samples_leaf": 2,
+        "regressor__max_features": 0.7,
+        "regressor__max_depth": 20
+    },
+    "cross_validation_mae": 83748.9035100373,
+    "test_mae": 71566.36017874372,
+    "test_rmse": 124767.07953699998,
+    "test_r2": 0.929022849781126
+}

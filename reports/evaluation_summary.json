@@ -1,0 +1,17 @@
+{
+    "best_model_by_mae": "Random Forest",
+    "comparison": [
+        {
+            "Model": "Decision Tree",
+            "MAE": 84935.49356137292,
+            "RMSE": 157941.63602274595,
+            "R2": 0.8862603719569229
+        },
+        {
+            "Model": "Random Forest",
+            "MAE": 71838.13636155865,
+            "RMSE": 122223.23771744534,
+            "R2": 0.9318876119288958
+        }
+    ]
+}
