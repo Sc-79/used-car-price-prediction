@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Predict your used car price with our AI-powered car price prediction system.">
+
+    <title>AutoPrice AI - Used Car Price Predictor</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <!-- ================= NAVBAR ================= -->
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <span class="logo-icon">🚗</span>
+
+                <span>
+                    AutoPrice
+                    <span class="logo-ai">AI</span>
+                </span>
+            </div>
+
+            <div class="nav-label">
+                ✨ Smart Car Valuation
+            </div>
+
+        </nav>
+
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <header class="hero">
+
+            <div class="hero-text">
+
+                <span class="tag">
+                    ✨ AI POWERED PREDICTION
+                </span>
+
+                <h1>
+                    Discover Your Car's
+                    <br>
+                    <span>True Value.</span>
+                </h1>
+
+                <p>
+                    Enter your car details and let our Machine Learning
+                    model estimate your car's price in seconds.
+                </p>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="car-emoji">
+                    🚙
+                </div>
+
+                <div class="sparkle sparkle-one">✦</div>
+                <div class="sparkle sparkle-two">✧</div>
+                <div class="sparkle sparkle-three">✦</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= MAIN FORM CARD ================= -->
+
+        <main class="form-card">
+
+            <div class="form-heading">
+
+                <div>
+                    <h2>Car Details</h2>
+
+                    <p>
+                        Tell us a little about your vehicle.
+                    </p>
+                </div>
+
+                <span class="form-icon">💜</span>
+
+            </div>
+
+
+            <!-- Car Prediction Form -->
+
+            <form id="carForm">
+
+                <div class="form-grid">
+
+
+                    <!-- Brand -->
+
+                    <div class="form-group">
+
+                        <label for="brand">
+                            Car Brand
+                        </label>
+
+                        <input
+                            type="text"
+                            id="brand"
+                            name="brand"
+                            placeholder="e.g. Hyundai"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Manufacturing Year -->
+
+                    <div class="form-group">
+
+                        <label for="year">
+                            Manufacturing Year
+                        </label>
+
+                        <input
+                            type="number"
+                            id="year"
+                            name="year"
+                            placeholder="e.g. 2020"
+                            min="1900"
+                            max="2026"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- KM Driven -->
+
+                    <div class="form-group">
+
+                        <label for="km_driven">
+                            Kilometers Driven
+                        </label>
+
+                        <input
+                            type="number"
+                            id="km_driven"
+                            name="km_driven"
+                            placeholder="e.g. 35000"
+                            min="0"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Fuel -->
+
+                    <div class="form-group">
+
+                        <label for="fuel">
+                            Fuel Type
+                        </label>
+
+                        <select id="fuel" name="fuel" required>
+
+                            <option value="">
+                                Select Fuel
+                            </option>
+
+                            <option value="Petrol">
+                                Petrol
+                            </option>
+
+                            <option value="Diesel">
+                                Diesel
+                            </option>
+
+                            <option value="CNG">
+                                CNG
+                            </option>
+
+                            <option value="LPG">
+                                LPG
+                            </option>
+
+                            <option value="Electric">
+                                Electric
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Seller Type -->
+
+                    <div class="form-group">
+
+                        <label for="seller_type">
+                            Seller Type
+                        </label>
+
+                        <select id="seller_type" name="seller_type" required>
+
+                            <option value="">
+                                Select Seller
+                            </option>
+
+                            <option value="Individual">
+                                Individual
+                            </option>
+
+                            <option value="Dealer">
+                                Dealer
+                            </option>
+
+                            <option value="Trustmark Dealer">
+                                Trustmark Dealer
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Transmission -->
+
+                    <div class="form-group">
+
+                        <label for="transmission">
+                            Transmission
+                        </label>
+
+                        <select id="transmission" name="transmission" required>
+
+                            <option value="">
+                                Select Transmission
+                            </option>
+
+                            <option value="Manual">
+                                Manual
+                            </option>
+
+                            <option value="Automatic">
+                                Automatic
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Owner -->
+
+                    <div class="form-group">
+
+                        <label for="owner">
+                            Previous Owner
+                        </label>
+
+                        <select id="owner" name="owner" required>
+
+                            <option value="">
+                                Select Owner
+                            </option>
+
+                            <option value="First Owner">
+                                First Owner
+                            </option>
+
+                            <option value="Second Owner">
+                                Second Owner
+                            </option>
+
+                            <option value="Third Owner">
+                                Third Owner
+                            </option>
+
+                            <option value="Fourth & Above Owner">
+                                Fourth & Above Owner
+                            </option>
+
+                            <option value="Test Drive Car">
+                                Test Drive Car
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Mileage -->
+
+                    <div class="form-group">
+
+                        <label for="mileage">
+                            Mileage (km/l)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="mileage"
+                            name="mileage"
+                            placeholder="e.g. 21"
+                            step="any"
+                            min="0.1"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Engine -->
+
+                    <div class="form-group">
+
+                        <label for="engine">
+                            Engine Capacity (CC)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="engine"
+                            name="engine"
+                            placeholder="e.g. 1197"
+                            min="1"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Max Power -->
+
+                    <div class="form-group">
+
+                        <label for="max_power">
+                            Maximum Power (BHP)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="max_power"
+                            name="max_power"
+                            placeholder="e.g. 83"
+                            step="any"
+                            min="0"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Seats -->
+
+                    <div class="form-group">
+
+                        <label for="seats">
+                            Number of Seats
+                        </label>
+
+                        <input
+                            type="number"
+                            id="seats"
+                            name="seats"
+                            placeholder="e.g. 5"
+                            min="1"
+                            max="20"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Predict Button -->
+
+                <button
+                    type="submit"
+                    class="predict-btn"
+                    id="predictButton"
+                >
+
+                    <span>✨ Predict Car Price</span>
+
+                    <span>→</span>
+
+                </button>
+
+
+                <!-- Prediction Result -->
+
+                <div
+                    id="result"
+                    class="result-card"
+                    hidden
+                    aria-live="polite"
+                >
+
+                    <div class="result-icon">
+                        🎉
+                    </div>
+
+                    <p class="result-label">
+                        Your Estimated Car Price
+                    </p>
+
+                    <h2 id="predictedPrice">
+                        ₹0
+                    </h2>
+
+                    <p id="resultDetails">
+                        Car details will appear here.
+                    </p>
+
+                    <p class="result-disclaimer">
+                        This is an AI-generated estimated price,
+                        not a guaranteed market value.
+                    </p>
+
+                </div>
+
+
+                <!-- Error Message -->
+
+                <p
+                    id="errorMessage"
+                    class="error-message"
+                    role="alert"
+                    hidden
+                ></p>
+
+            </form>
+
+
+            <!-- Footer -->
+
+            <div class="footer-note">
+
+                💜 Powered by Machine Learning
+
+                <span>·</span>
+
+                Random Forest Regression
+
+            </div>
+
+        </main>
+
+
+        <!-- ================= PAGE FOOTER ================= -->
+
+        <footer class="page-footer">
+
+            Made with 💜 for smarter car valuation.
+
+        </footer>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
